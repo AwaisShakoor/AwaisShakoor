@@ -7,13 +7,13 @@
 
 ---
 
-- 🔭 I’m currently working on **React Projects**
+- 🔭 I’m currently working on **React.JS and Node.JS Projects**
   
 - 🌱 I’m currently learning **Redux, TypeScript**
   
 - 👯 I’m looking to collaborate on **Open Source Projects**
   
-- 💬 Ask me about **React, JavaScript**
+- 💬 Ask me about **JavaScript, TypeScript, React.JS, Redux Toolkit, Next.JS, Node.JS, Express.JS, PostgreSQL, Prisma**
   
 - 📫 Reach me at **awaisshakoor65@gmail.com**
   
