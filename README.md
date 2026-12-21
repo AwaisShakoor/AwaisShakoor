@@ -13,7 +13,7 @@
   
 - 👯 I’m looking to collaborate on **Open Source Projects**
   
-- 💬 Ask me about **JavaScript, TypeScript, React.JS, Redux Toolkit, Next.JS, Node.JS, Express.JS, PostgreSQL, Prisma**
+- 💬 Ask me about **JavaScript, TypeScript, React.JS, Redux Toolkit, Next.JS, Node.JS, Express.JS, PostgreSQL, Prisma, Socket.IO, Redis**
   
 - 📫 Reach me at **awaisshakoor65@gmail.com**
   
